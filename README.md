@@ -357,7 +357,7 @@ The full list — offline machines, database restarts, configuration, update and
 |---|---|
 | [Telegram @PentestDB](https://t.me/PentestDB) | Purchase, renewal, HWID/key issues, installation help |
 | [GitHub PentestDB](https://github.com/PentestDB) | Release notes and public documentation |
-[FACEBOOK PAGE]((https://www.facebook.com/vektorsecpentestdb/)| Release notes and public documentation |
+[FACEBOOK PAGE](https://www.facebook.com/vektorsecpentestdb/)| Release notes and public documentation |
 
 When you write, include:
 
