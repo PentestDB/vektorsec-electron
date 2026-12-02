@@ -6,5 +6,5 @@ copy /b VektorSec-1.2.8-trial-linux-x64.tar.gz.001+VektorSec-1.2.8-trial-linux-x
 echo.
 echo Done. Verifying SHA-256 ...
 certutil -hashfile "VektorSec-1.2.8-trial-linux-x64.tar.gz" SHA256
-echo Expected: 98801D5F88F907A7AEEF21FFC58E855755EFE4AFE01C222F5960C0042D2FAF8A
+echo Expected: 8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC
 pause

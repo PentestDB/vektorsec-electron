@@ -1,0 +1,31 @@
+VektorSec 1.2.8 — split Linux TRIAL bundle manifest
+
+original file : VektorSec-1.2.8-trial-linux-x64.tar.gz
+size          : 373124755 bytes
+sha256        : 8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC
+chunk size    : 20971520 bytes (20 MiB)
+parts         : 18
+tarball mtime : 2026-12-02T05:31:30.229Z
+
+part list:
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.001     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.002     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.003     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.004     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.005     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.006     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.007     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.008     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.009     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.010     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.011     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.012     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.013     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.014     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.015     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.016     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.017     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.018     16608915 bytes
+
+join (Linux / macOS):  bash JOIN-linux-trial.sh
+join (any OS):         cat VektorSec-1.2.8-trial-linux-x64.tar.gz.0* > VektorSec-1.2.8-trial-linux-x64.tar.gz

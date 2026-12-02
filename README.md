@@ -137,13 +137,13 @@ bash JOIN-linux.sh
 Expected tail of the output:
 
 ```
-Rebuilt: VektorSec-1.2.8-trial-linux-x64.tar.gz (373133727 bytes)
+Rebuilt: VektorSec-1.2.8-trial-linux-x64.tar.gz (373124755 bytes)
 Checking SHA-256 ...
 VektorSec-1.2.8-trial-linux-x64.tar.gz: OK
 ```
 
 On Windows double-click **`JOIN.bat`** — it prints the same expected hash
-`98801D5F88F907A7AEEF21FFC58E855755EFE4AFE01C222F5960C0042D2FAF8A`.
+`8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC`.
 
 A `FAILED` line means one part is truncated: compare its size with `MANIFEST.txt` and download
 that part again. **Do not install while the hash does not match.**
@@ -368,6 +368,6 @@ When you write, include:
 ---
 
 **VektorSec 1.2.8 (trial, Linux x64)** · SHA-256 of the bundle:
-`98801D5F88F907A7AEEF21FFC58E855755EFE4AFE01C222F5960C0042D2FAF8A`
+`8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC`
 
 ---

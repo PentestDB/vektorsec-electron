@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 BASE="VektorSec-1.2.8-trial-linux-x64.tar.gz"
-EXPECTED="98801D5F88F907A7AEEF21FFC58E855755EFE4AFE01C222F5960C0042D2FAF8A"
+EXPECTED="8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC"
 
 # every part must be there before concatenating: a missing .0XX would silently
 # produce a shorter file and only the hash check would catch it

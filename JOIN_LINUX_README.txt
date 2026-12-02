@@ -1,9 +1,9 @@
-﻿VektorSec 1.2.7 — Linux (x64) — วิธีต่อไฟล์พาร์ทและติดตั้ง
+VektorSec 1.2.8 (trial) — Linux (x64) — วิธีต่อไฟล์พาร์ทและติดตั้ง
 ======================================================================
 
-ไฟล์ที่ต้องมีให้ครบ : 27 พาร์ท (.001 ถึง 027)
-ขนาดหลังต่อเสร็จ   : 563,770,928 bytes
-SHA-256 ที่ถูกต้อง : 06549B07E33232581117BB2A17BDFD6DBD02FBCAC31B0C475376C95F93693B02
+ไฟล์ที่ต้องมีให้ครบ : 18 พาร์ท (.001 ถึง 018)
+ขนาดหลังต่อเสร็จ   : 373,124,755 bytes
+SHA-256 ที่ถูกต้อง : 8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC
 
 ---------------------------------------------------------------------
 1) ต่อพาร์ทกลับเป็นไฟล์เดียว
@@ -15,19 +15,19 @@ SHA-256 ที่ถูกต้อง : 06549B07E33232581117BB2A17BDFD6DBD02FBC
 
 หรือสั่งเอง (ผลเหมือนกัน) — ต้องเรียงตามชื่อไฟล์ .001 .002 ... :
 
-    cat VektorSec-1.2.7-customer-linux-x64.tar.gz.0* > VektorSec-1.2.7-customer-linux-x64.tar.gz
-    sha256sum -c VektorSec-1.2.7-customer-linux-x64.tar.gz.sha256
+    cat VektorSec-1.2.8-trial-linux-x64.tar.gz.0* > VektorSec-1.2.8-trial-linux-x64.tar.gz
+    sha256sum -c VektorSec-1.2.8-trial-linux-x64.tar.gz.sha256
 
-ต้องขึ้น OK / VektorSec-1.2.7-customer-linux-x64.tar.gz: OK
-ถ้าขึ้น FAILED → พาร์ทใดพาร์ทหนึ่งโหลดไม่ครบ ให้เทียบขนาดไฟล์กับ MANIFEST-linux.txt
+ต้องขึ้น OK / VektorSec-1.2.8-trial-linux-x64.tar.gz: OK
+ถ้าขึ้น FAILED → พาร์ทใดพาร์ทหนึ่งโหลดไม่ครบ ให้เทียบขนาดไฟล์กับ MANIFEST.txt
 แล้วโหลดพาร์ทนั้นใหม่ — อย่าติดตั้งถ้า hash ยังไม่ตรง
 
 ---------------------------------------------------------------------
 2) แตกไฟล์และติดตั้ง (ต้องใช้ sudo / root)
 ---------------------------------------------------------------------
 
-    tar xzf VektorSec-1.2.7-customer-linux-x64.tar.gz
-    cd vektorsec-1.2.7
+    tar xzf VektorSec-1.2.8-trial-linux-x64.tar.gz
+    cd vektorsec-1.2.8
     sudo bash install.sh
 
 ตัวเลือก:
@@ -77,32 +77,23 @@ considered secure) ดูวิธีแก้ใน INSTALL-linux.md หัว�
 ---------------------------------------------------------------------
 Parts
 ---------------------------------------------------------------------
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.001     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.002     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.003     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.004     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.005     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.006     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.007     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.008     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.009     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.010     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.011     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.012     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.013     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.014     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.015     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.016     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.017     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.018     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.019     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.020     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.021     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.022     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.023     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.024     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.025     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.026     20971520 bytes
-  VektorSec-1.2.7-customer-linux-x64.tar.gz.027     18511408 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.001     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.002     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.003     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.004     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.005     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.006     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.007     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.008     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.009     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.010     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.011     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.012     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.013     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.014     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.015     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.016     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.017     20971520 bytes
+  VektorSec-1.2.8-trial-linux-x64.tar.gz.018     16608915 bytes
 
 ⚠️ Acceptable use: VektorSec is for authorized security testing only.
