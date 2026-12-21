@@ -1,6 +1,6 @@
-# 🛡️ VektorSec — Linux Quick Start
+# 🛡️ VektorSec — Quick Start
 
-**Linux x64 build (Ubuntu / Debian / Kali)** · version **1.2.8** · **trial edition** · PentestDB @ Developer By Raysiya
+**Linux x64 build (Ubuntu / Debian / Kali) · Windows** · version **1.3.1** · **trial edition** · PentestDB @ Developer By Raysiya
 
 > ⚠️ **Authorized testing only.** VektorSec is for penetration tests you are allowed to
 > perform (work inside an agreed scope), CTF / boot2root labs and systems you own. Using it
@@ -13,16 +13,43 @@ update, uninstall, **admin password reset**) is in **[INSTALL.md](./INSTALL.md)*
 
 ---
 
-## 🆕 What is new in 1.2.8
+## 🎫 Want to try before you buy?
+
+1. **Fill in the request form** →
+   **[VektorSec trial request (Google Form)](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1)**
+2. **Contact us on Facebook** →
+   **[facebook.com/new.Raysiya.wongyai](https://www.facebook.com/new.Raysiya.wongyai/)**
+
+We reply with a **trial build / trial key** for your machine (the **Machine ID / HWID** is
+shown on the activation wall and at `/license` → *Copy HWID*).
+
+| Channel | Use it for |
+|---|---|
+| 🎫 [Trial request form](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | Try-before-buy request |
+| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | Contact the vendor: follow-up, purchase, questions |
+| ✈️ [Telegram @PentestDB](https://t.me/PentestDB) | Fastest support for HWID / installation issues |
+| 🐙 [GitHub — PentestDB/vektorsec-electron](https://github.com/PentestDB/vektorsec-electron) | Downloads, release notes |
+
+---
+
+## 🆕 What is new in 1.3.1
 
 | Area | What changed |
 |---|---|
-| **Linux package** | Ships as a single `tar.gz` bundle: `install.sh` provisions Node.js 22, MongoDB 7.0 and Redis, creates the `vektorsec` system user, installs a **systemd** unit and opens the UI port — no Docker, no manual steps. |
-| **Trial edition** | The free trial is counted **server-side** (not from the machine clock), so moving the system clock does not extend it. After it ends, paste a HWID-bound key on **/license**. |
-| **Admin recovery** | New documented path to regain the built-in administrator: generate a **bcryptjs** hash and write it straight into MongoDB — [INSTALL.md §4.6](./INSTALL.md). No reinstall, no data loss. |
-| **Report deliverable** | Workspace page → *Pentest report & logs* writes the client report (Markdown / HTML / JSON) plus every log file into one folder in a single action. |
-| **Tamper-evident audit** | Merkle-chained audit log — findings keep a provable order, so an exported report can be defended. |
-| **Browser + Racer agents** | Magnitude-compatible browser agent (VNC view) and parallel *Racer* agents for the same objective. |
+| **Investigation dossier** | The Investigation view no longer shows *"Report (0) / Targets: 0"* after a run — session lookup now resolves the string `sessionId` (owned by `uid`) instead of a non-existent `userId` field; the dossier also folds in the `targetmemories` collection and live shell sessions. |
+| **Counter reconciliation** | TARGETS / EXPLOITED / COMPROMISED / FINDINGS in the Investigation tabs and the Attack Path toolbar now derive from the same records — the numbers can no longer drift apart. |
+| **Report formatting** | Markdown tables are split onto one row per line, a chronological timeline table is sorted newest-first (UTC), stray `+…` diff lines are stripped; the chat renders tables properly (remark-gfm). |
+| **Filters** | *Clear filters* now resets the IP filter too, and the IP filter also matches a finding's endpoint/host/title/CVE/CWE. |
+| **Clear errors** | A refused Investigation request (402 / 403 tier / 404 / 500) now shows the real reason in an alert with Retry instead of an empty panel. |
+| **Mid-session activation** | Activating a key now invalidates the cached licence verdict immediately (no more stale 403 / tier lock until the next mount). |
+| **Models** | Claude 5-series bumped to **5.5**; the model catalogue now also carries Google (Gemini) and Mistral; DeepSeek moved to the **V4 line** (`deepseek-flash`, `deepseek-v4-pro`) — retired `deepseek-chat` / `deepseek-reasoner` / `v3` / `r1` ids still resolve to Flash. |
+| **Composer `+` menu** | New `+` button in the prompt bar: attach file/image, slash commands, target prompt templates, insert session/scope context, clear draft. |
+| **Windows install** | The app now **installs its own MongoDB + Redis on first launch** (one-time ~130 MB download, shown as a "first-time setup" dialog) instead of leaving you with a 240 s wait / `The backend did not start on port 8081 after 240s`. |
+| **Linux install** | `install.sh` is idempotent, repairs masked DB units + `redis-cli ping`, explains a `/api/ready = 502`, seeds `ADMIN_PASSWORD` and prints the `/admin` credentials; `--no-deps` still probes readiness. |
+| **Version info** | `GET /api/ready` and `GET /api/local/version` now report the running version. |
+| **Previously (1.2.8 / 1.3.0)** | Linux `tar.gz` bundle with `install.sh` (Node 22 + MongoDB 7 + Redis + systemd), server-counted trial, admin password recovery, report + logs deliverable, tamper-evident audit log, Browser + Racer agents; **v1.3.0** added the **Investigation Studio** (Threat & Attack-Surface Intelligence). |
+
+Full details: [CHANGELOG](https://github.com/PentestDB/vektorsec-community/blob/main/CHANGELOG.md).
 
 ---
 
@@ -355,9 +382,11 @@ The full list — offline machines, database restarts, configuration, update and
 
 | Channel | Use it for |
 |---|---|
+| 🎫 [Trial request form](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | **Try before buying** — ask for a trial build / trial key |
+| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | Contact the vendor: follow-up, purchase, questions |
+| 📘 [Facebook page — VektorSec](https://www.facebook.com/vektorsecpentestdb/) | Release notes and public documentation |
 | [Telegram @PentestDB](https://t.me/PentestDB) | Purchase, renewal, HWID/key issues, installation help |
 | [GitHub PentestDB](https://github.com/PentestDB) | Release notes and public documentation |
-[FACEBOOK PAGE](https://www.facebook.com/vektorsecpentestdb/)| Release notes and public documentation |
 
 When you write, include:
 
@@ -367,7 +396,8 @@ When you write, include:
 
 ---
 
-**VektorSec 1.2.8 (trial, Linux x64)** · SHA-256 of the bundle:
-`8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC`
+**VektorSec 1.3.1 — trial edition (Linux x64 · Windows)** · PentestDB @ Developer By Raysiya
+
+*Authorized testing only*
 
 ---

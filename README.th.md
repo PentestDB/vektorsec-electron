@@ -1,6 +1,6 @@
 # 🛡️ VektorSec — คู่มือลูกค้า (เริ่มต้นอย่างเร็ว)
 
-**Windows + Linux (x64)** · เวอร์ชัน **1.2.7** · PentestDB @ Developer By Raysiya
+**Windows + Linux (x64)** · เวอร์ชัน **1.3.1** · PentestDB @ Developer By Raysiya
 
 > ⚠️ **ใช้ทดสอบเฉพาะระบบที่ได้รับอนุญาต** VektorSec มีไว้สำหรับงาน penetration test ที่คุณได้รับ
 > มอบหมาย (อยู่ใน scope ที่ตกลงกันไว้), ห้องแล็บ CTF / boot2root และระบบที่คุณเป็นเจ้าของ การใช้กับ
@@ -11,9 +11,49 @@
 
 | ไฟล์ที่ได้รับ | ไปที่ |
 |---|---|
-| `VektorSec-Setup-1.2.7-customer.exe` (ตัวติดตั้ง Windows) | §4 ด้านล่าง · คู่มือเต็ม **[INSTALL.md](./INSTALL.md)** |
-| `VektorSec-1.2.7-customer-linux-x64.tar.gz` (หรือพาร์ท `.tar.gz.001 …`) | **§4ข** ด้านล่าง · คู่มือเต็ม **[INSTALL-linux.md](./INSTALL-linux.md)** |
+| `VektorSec-Setup-1.3.1-customer.exe` (ตัวติดตั้ง Windows) | §4 ด้านล่าง · คู่มือเต็ม **[INSTALL.md](./INSTALL.md)** |
+| `VektorSec-1.3.1-customer-linux-x64.tar.gz` (หรือพาร์ท `.tar.gz.001 …`) | **§4ข** ด้านล่าง · คู่มือเต็ม **[INSTALL-linux.md](./INSTALL-linux.md)** |
 | เอกสารภาษาอังกฤษ | **[README.md](./README.md)** · **[INSTALL-linux.en.md](./INSTALL-linux.en.md)** |
+| อยากทดลองใช้ (trial) | **§0 — ขอทดลองใช้** ด้านล่าง |
+
+---
+
+## 0. 🎫 ขอทดลองใช้ (trial) — สำหรับคนที่อยากลองก่อนซื้อ
+
+1. **กรอกแบบฟอร์มคำขอ** →
+   **[แบบฟอร์มขอทดลองใช้ VektorSec (Google Form)](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1)**
+2. **ติดต่อทาง Facebook** →
+   **[facebook.com/new.Raysiya.wongyai](https://www.facebook.com/new.Raysiya.wongyai/)**
+
+ทีมงานจะตอบกลับพร้อม **trial build / trial key** สำหรับเครื่องของคุณ (ดู **Machine ID / HWID** ได้ที่หน้า activation และที่ `/license` → *คัดลอก HWID*)
+
+| ช่องทาง | ใช้สำหรับ |
+|---|---|
+| 🎫 [แบบฟอร์มขอทดลองใช้](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | ขอทดลองใช้ก่อนซื้อ |
+| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | ติดต่อผู้ขาย: ติดตามผล, ซื้อ, ถาม |
+| ✈️ [Telegram @PentestDB](https://t.me/PentestDB) | ซัพพอร์ตเรื่อง HWID / การติดตั้ง (เร็วที่สุด) |
+| 🐙 [GitHub — PentestDB/vektorsec-electron](https://github.com/PentestDB/vektorsec-electron) | ดาวน์โหลด, release notes |
+
+---
+
+## 🆕 มีอะไรใหม่ใน v1.3.1
+
+| ด้าน | การเปลี่ยนแปลง |
+|---|---|
+| 🧭 **Investigation dossier** | หน้าต่าง Investigation ไม่ขึ้น *"Report (0) / Targets: 0"* หลังรันอีกแล้ว — การค้นหา session ใช้ `sessionId` (ผูกกับ `uid`) แทนฟิลด์ `userId` ที่ไม่มีอยู่; dossier ยังรวม `targetmemories` และ shell session ที่ยังเปิดอยู่ด้วย |
+| 🔢 **ตัวเลขตรงกัน** | TARGETS / EXPLOITED / COMPROMISED / FINDINGS ในแท็บ Investigation กับ toolbar ของ Attack Path มาจากชุดข้อมูลเดียวกัน — ตัวเลขไม่เพี้ยนกันอีก |
+| 🧾 **จัดรูปแบบรายงาน** | แตกตาราง Markdown เป็นบรรทัดละแถว, เรียงตาราง timeline ใหม่ล่าสุดก่อน (UTC), ตัดบรรทัด `+…` ของ diff ที่หลุด; แชทแสดงตารางได้ถูกต้อง (remark-gfm) |
+| 🔍 **ตัวกรอง** | *Clear filters* รีเซ็ตตัวกรอง IP ด้วย, และตัวกรอง IP ค้นเจอ endpoint/host/title/CVE/CWE ของ finding |
+| ⚠️ **ข้อผิดพลาดชัดเจน** | คำขอ Investigation ที่ถูกปฏิเสธ (402 / 403 tier / 404 / 500) แสดงสาเหตุจริงใน alert พร้อมปุ่ม Retry แทนหน้าว่าง |
+| 🔑 **activate กลางเซสชัน** | ใส่คีย์แล้วล้าง cache ของ license verdict ทันที (ไม่ต้องรอ mount ใหม่) |
+| 🤖 **โมเดล** | Claude 5-series อัปเป็น **5.5**; แคตตาล็อกเพิ่ม Google (Gemini) และ Mistral; DeepSeek เปลี่ยนเป็น **V4** (`deepseek-flash`, `deepseek-v4-pro`) — id เก่า `deepseek-chat` / `deepseek-reasoner` / `v3` / `r1` ยังใช้ได้ (resolve เป็น Flash) |
+| ✨ **เมนู `+` ในช่องแชท** | ปุ่ม `+` ใหม่ในแถบ prompt: แนบไฟล์/รูป, slash command, เทมเพลตคำสั่งเป้าหมาย, แทรก context ของ session/scope, ล้าง draft |
+| 🪟 **ติดตั้ง Windows** | แอป **ติดตั้ง MongoDB + Redis ให้เองตอนเปิดครั้งแรก** (ดาวน์โหลดครั้งเดียว ~130 MB ขึ้น dialog "first-time setup") ไม่ต้องรอ 240 วิ / ไม่เจอ `The backend did not start on port 8081 after 240s` |
+| 🐧 **ติดตั้ง Linux** | `install.sh` รันซ้ำได้, ซ่อม unit ที่ถูก mask + ตรวจ `redis-cli ping`, อธิบาย `/api/ready = 502`, เตรียม `ADMIN_PASSWORD` และพิมพ์ข้อมูล `/admin`; `--no-deps` ยังตรวจ readiness |
+| ℹ️ **ข้อมูลเวอร์ชัน** | `GET /api/ready` และ `GET /api/local/version` รายงานเวอร์ชันที่รันอยู่ |
+| 🔧 **ก่อนหน้า (1.2.8 / 1.3.0)** | ชุด Linux `tar.gz` + `install.sh` (Node 22 + MongoDB 7 + Redis + systemd), trial นับจากเซิร์ฟเวอร์, กู้รหัส admin, รายงาน + logs, audit log แบบ tamper-evident, Browser + Racer agents; **v1.3.0** เพิ่ม **Investigation Studio** |
+
+รายละเอียดเต็ม: [CHANGELOG](https://github.com/PentestDB/vektorsec-community/blob/main/CHANGELOG.md)
 
 ---
 
@@ -494,6 +534,9 @@ powershell -ExecutionPolicy Bypass -File "$install\resources\app\scripts\local-d
 
 | ช่องทาง | ใช้สำหรับ |
 |---|---|
+| 🎫 [แบบฟอร์มขอทดลองใช้](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | **ทดลองใช้ก่อนซื้อ** — ขอ trial build / trial key |
+| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | ติดต่อผู้ขาย: ติดตามผล, ซื้อ, ถาม |
+| 📘 [Facebook page — VektorSec](https://www.facebook.com/vektorsecpentestdb/) | Release notes และเอกสารสาธารณะ |
 | [Telegram @PentestDB](https://t.me/PentestDB) | ซื้อ ต่ออายุ ปัญหา HWID/คีย์ และการติดตั้ง |
 | [GitHub PentestDB](https://github.com/PentestDB) | Release notes และเอกสารสาธารณะ |
 
@@ -508,7 +551,7 @@ powershell -ExecutionPolicy Bypass -File "$install\resources\app\scripts\local-d
 
 <div align="center">
 
-**VektorSec 1.2.7 — customer build (Windows + Linux)**
+**VektorSec 1.3.1 — customer build (Windows + Linux)**
 PentestDB @ Developer By Raysiya
 
 *ใช้ทดสอบเฉพาะระบบที่ได้รับอนุญาต*
