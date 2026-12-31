@@ -1,55 +1,54 @@
 # 🛡️ VektorSec — Quick Start
 
-**Linux x64 build (Ubuntu / Debian / Kali) · Windows** · version **1.3.1** · **trial edition** · PentestDB @ Developer By Raysiya
+**Linux x64 build (Ubuntu / Debian / Kali) · Windows** · version **1.3.4** · **trial edition** · PentestDB @ Developer By Raysiya
 
 > ⚠️ **Authorized testing only.** VektorSec is for penetration tests you are allowed to
 > perform (work inside an agreed scope), CTF / boot2root labs and systems you own. Using it
 > against systems you have no written permission to test is illegal, and you are responsible
 > for everything you run. See §10 below.
 
-This page is the short version: **assemble the parts → install → first login → license**.
+This page is the short version: **download → install → first login → license**.
 The complete walkthrough (database options, offline machines, every troubleshooting case,
 update, uninstall, **admin password reset**) is in **[INSTALL.md](./INSTALL.md)**.
 
 ---
 
-## 🎫 Want to try before you buy?
+## 🎫 Download and try before you buy
 
-1. **Fill in the request form** →
-   **[VektorSec trial request (Google Form)](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1)**
-2. **Contact us on Facebook** →
-   **[facebook.com/new.Raysiya.wongyai](https://www.facebook.com/new.Raysiya.wongyai/)**
+**Trial build — Windows `.exe` and Linux x64 `.tar.gz` — one file each, nothing to join.**
 
-We reply with a **trial build / trial key** for your machine (the **Machine ID / HWID** is
-shown on the activation wall and at `/license` → *Copy HWID*).
+| Build | Download |
+|---|---|
+| 🪟 Windows (10 / 11, x64) | [`VektorSec-Setup-1.3.4-trial.exe`](../../releases/latest) |
+| 🐧 Linux x64 (Ubuntu / Debian / Kali) | [`VektorSec-1.3.4-trial-linux-x64.tar.gz`](../../releases/latest) |
+| 🌐 Newest build + SHA-256 | **https://store.pentrail.dev/download** |
+
+The trial starts a **7-day trial** clock on the server; paste a licence key at `/license` →
+**Activate** to unlock a paid licence (the key is bound to your **HWID** — copy it from the
+activation wall or `/license` → *Copy HWID*).
 
 | Channel | Use it for |
 |---|---|
-| 🎫 [Trial request form](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | Try-before-buy request |
-| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | Contact the vendor: follow-up, purchase, questions |
-| ✈️ [Telegram @PentestDB](https://t.me/PentestDB) | Fastest support for HWID / installation issues |
-| 🐙 [GitHub — PentestDB/vektorsec-electron](https://github.com/PentestDB/vektorsec-electron) | Downloads, release notes |
+| ⬇️ [Releases — latest](../../releases/latest) | Trial installers (Windows `.exe`, Linux `.tar.gz`) |
+| 🌐 [store.pentrail.dev/download](https://store.pentrail.dev/download) | Always the newest build + SHA-256; paid build after sign-in |
+| 🎫 [Trial request form](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | Ask for a trial key for your machine |
+| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | Contact the vendor: purchase, questions |
+| ✈️ [Telegram @PentestDB](https://t.me/PentestDB) | Fastest support for HWID / licence / installation |
 
 ---
 
-## 🆕 What is new in 1.3.1
+## 🆕 What is new in 1.3.4
 
 | Area | What changed |
 |---|---|
-| **Investigation dossier** | The Investigation view no longer shows *"Report (0) / Targets: 0"* after a run — session lookup now resolves the string `sessionId` (owned by `uid`) instead of a non-existent `userId` field; the dossier also folds in the `targetmemories` collection and live shell sessions. |
-| **Counter reconciliation** | TARGETS / EXPLOITED / COMPROMISED / FINDINGS in the Investigation tabs and the Attack Path toolbar now derive from the same records — the numbers can no longer drift apart. |
-| **Report formatting** | Markdown tables are split onto one row per line, a chronological timeline table is sorted newest-first (UTC), stray `+…` diff lines are stripped; the chat renders tables properly (remark-gfm). |
-| **Filters** | *Clear filters* now resets the IP filter too, and the IP filter also matches a finding's endpoint/host/title/CVE/CWE. |
-| **Clear errors** | A refused Investigation request (402 / 403 tier / 404 / 500) now shows the real reason in an alert with Retry instead of an empty panel. |
-| **Mid-session activation** | Activating a key now invalidates the cached licence verdict immediately (no more stale 403 / tier lock until the next mount). |
-| **Models** | Claude 5-series bumped to **5.5**; the model catalogue now also carries Google (Gemini) and Mistral; DeepSeek moved to the **V4 line** (`deepseek-flash`, `deepseek-v4-pro`) — retired `deepseek-chat` / `deepseek-reasoner` / `v3` / `r1` ids still resolve to Flash. |
-| **Composer `+` menu** | New `+` button in the prompt bar: attach file/image, slash commands, target prompt templates, insert session/scope context, clear draft. |
-| **Windows install** | The app now **installs its own MongoDB + Redis on first launch** (one-time ~130 MB download, shown as a "first-time setup" dialog) instead of leaving you with a 240 s wait / `The backend did not start on port 8081 after 240s`. |
-| **Linux install** | `install.sh` is idempotent, repairs masked DB units + `redis-cli ping`, explains a `/api/ready = 502`, seeds `ADMIN_PASSWORD` and prints the `/admin` credentials; `--no-deps` still probes readiness. |
-| **Version info** | `GET /api/ready` and `GET /api/local/version` now report the running version. |
+| **Download page** | **https://store.pentrail.dev/download** — the trial build for Windows and Linux with size, date and copyable SHA-256; the full build is offered to a signed-in licence holder. |
+| **Licence plans & pricing** | `/pricing` and `/topup` now list the licence packages sold in the store (term-based: 30 d → lifetime, USD + THB) instead of token bundles; the copy is edited in **Admin → Content → Pricing & Top-up**. |
+| **VektorSec Assistant** | The assistant explains buying, paying and renewing a licence; a small floating Assistant button sits on every page and collapses back to the page you came from. |
+| **Thai / English** | Thai visitors get the site in Thai automatically (country → `th`, everyone else `en`); English copy the dictionaries miss is auto-translated. |
+| **Security** | Strict CSP with per-request nonces (no `unsafe-inline`), 2FA enrolment requires e-mail confirmation, OAuth `state` is bound to the browser, reCAPTCHA v3 on sign-in, Cloudflare rate limits and every port other than 80/443 closed. |
+| **Admin** | *Delete* on every licence row (including unclaimed `pending` ones) and pill-style top navigation that no longer wraps. |
 | **Previously (1.2.8 / 1.3.0)** | Linux `tar.gz` bundle with `install.sh` (Node 22 + MongoDB 7 + Redis + systemd), server-counted trial, admin password recovery, report + logs deliverable, tamper-evident audit log, Browser + Racer agents; **v1.3.0** added the **Investigation Studio** (Threat & Attack-Surface Intelligence). |
-
-Full details: [CHANGELOG](https://github.com/PentestDB/vektorsec-community/blob/main/CHANGELOG.md).
+ [CHANGELOG](https://github.com/PentestDB/vektorsec-community/blob/main/CHANGELOG.md).
 
 ---
 
@@ -70,14 +69,8 @@ Full details: [CHANGELOG](https://github.com/PentestDB/vektorsec-community/blob/
 ## ⚡ TL;DR
 
 ```bash
-# 1. Join the 18 parts back into one file and verify it
-bash JOIN-linux.sh
-#    (no bash? cat VektorSec-1.2.8-trial-linux-x64.tar.gz.0* > VektorSec-1.2.8-trial-linux-x64.tar.gz
-#     sha256sum -c VektorSec-1.2.8-trial-linux-x64.tar.gz.sha256   -> must print OK)
-
-# 2. Unpack
-tar xzf VektorSec-1.2.8-trial-linux-x64.tar.gz
-cd vektorsec-1.2.8
+# 1. Download the bundle (single file) — https://github.com/PentestDB/vektorsec-electron/releases/latest\nsha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz\n#    must print 5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974\n\n# 2. Unpack\ntar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4
 
 # 3. Install (needs sudo; installs Node 22 + MongoDB 7 + Redis if missing)
 sudo bash install.sh
@@ -116,25 +109,27 @@ the evidence.
 | Several targets at once | One workspace per engagement, each with its own sessions, findings and reports |
 
 
-## 2. 📦 What is in this folder
+## 2. 📦 What is in this repository
 
 | File | What it is |
 |---|---|
-| `VektorSec-1.2.8-trial-linux-x64.tar.gz.001` … `.018` | The Linux x64 bundle, **split into 18 parts of 20 MiB** (≈ 356 MB total, last part smaller). All 18 are required. |
-| `VektorSec-1.2.8-trial-linux-x64.tar.gz.sha256` | SHA-256 of the reassembled `tar.gz` — proves the download is intact. |
-| `JOIN-linux.sh` | Join the parts and verify the hash in one step (Linux / macOS). |
-| `JOIN.bat` | The same for Windows (`copy /b` + `certutil`). |
-| `MANIFEST.txt` | Exact size of every part + the full-file hash — compare sizes when a part looks short. |
-| `JOIN_README.txt` | How to join the parts, in Thai and English, plus the first-login steps. |
 | `README.md` | This quick start. |
 | `INSTALL.md` | Full guide: installation, configuration, verification, troubleshooting, **admin password reset**, update and uninstall. |
+| `INSTALL-linux.md` · `INSTALL-linux.en.md` | Linux (Ubuntu / Debian / Kali) step-by-step — Thai and English. |
+| `README.th.md` | Thai quick start (คู่มือลูกค้าฉบับภาษาไทย). |
 | `pic/` (`01-landing.jpg` … `04-practice-targets.jpg`) | The four screenshots used here — **not needed to install**. |
 
-> **This repository ships the trial (Linux x64) bundle only.** The admin bundle is not
-> distributed here. If you were given one, follow the same join procedure with its own file name.
+**Where are the installers?** A build is ~350 MB, so it is **not stored in git** — download it from
+**[Releases](../../releases/latest)** or the store page **https://store.pentrail.dev/download**:
 
-**Nothing to join by hand?** Grab the single `tar.gz` from the vendor instead — the parts exist
-only because GitHub caps a single file at 100 MB.
+| Build | File | Size | SHA-256 |
+|---|---|---|---|
+| Windows trial | `VektorSec-Setup-1.3.4-trial.exe` | 346.8 MB | `95532c87b9813208d1fde552c494c12886368f9b4404f653acca3b044937b1f7` |
+| Linux x64 trial | `VektorSec-1.3.4-trial-linux-x64.tar.gz` | 358.0 MB | `5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974` |
+
+> **This repository ships the trial build only.** The paid (`customer`) build is delivered through
+> the store: sign in at https://store.pentrail.dev → **My licences** → *Get my key*, then open
+> https://store.pentrail.dev/download.
 
 ---
 
@@ -154,32 +149,31 @@ only because GitHub caps a single file at 100 MB.
 
 ## 4. 🚀 Install and first login (about 15 minutes)
 
-### Step 1 — Join the parts and verify
+### Step 1 — Download and verify
+
+Get `VektorSec-1.3.4-trial-linux-x64.tar.gz` from **[Releases](../../releases/latest)** (or
+**https://store.pentrail.dev/download**) and check it:
 
 ```bash
-# inside the folder that holds the 18 parts
-bash JOIN-linux.sh
+sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
 ```
 
-Expected tail of the output:
+It must print:
 
 ```
-Rebuilt: VektorSec-1.2.8-trial-linux-x64.tar.gz (373124755 bytes)
-Checking SHA-256 ...
-VektorSec-1.2.8-trial-linux-x64.tar.gz: OK
+5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974  VektorSec-1.3.4-trial-linux-x64.tar.gz
 ```
 
-On Windows double-click **`JOIN.bat`** — it prints the same expected hash
-`8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC`.
-
-A `FAILED` line means one part is truncated: compare its size with `MANIFEST.txt` and download
-that part again. **Do not install while the hash does not match.**
+A different value means the download is truncated — download the file again.
+**Do not install while the hash does not match.** On Windows the matching installer is
+`VektorSec-Setup-1.3.4-trial.exe` (verify with
+`Get-FileHash .\VektorSec-Setup-1.3.4-trial.exe -Algorithm SHA256`).
 
 ### Step 2 — Unpack and install
 
 ```bash
-tar xzf VektorSec-1.2.8-trial-linux-x64.tar.gz
-cd vektorsec-1.2.8
+tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4
 sudo bash install.sh
 ```
 
@@ -346,8 +340,8 @@ Only **3001** should ever be reachable from other machines. Never expose 8081, 2
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| `JOIN-linux.sh` prints `SHA-256 mismatch` | A part downloaded short, or parts from another build got mixed in | Compare sizes with `MANIFEST.txt`, re-download that part — never mix parts from another release |
-| `tar: Unexpected EOF` | The joined file is incomplete | Re-join after fixing the part |
+| `sha256sum` does not match the value above | The download is truncated, or another build got mixed in | Download the file again — never install while the hash does not match |
+| `tar: Unexpected EOF` | The download is incomplete | Download the bundle again and verify the hash |
 | Login: **Gateway upstream error** | Backend down — MongoDB or Redis missing / unreachable | `sudo systemctl status vektorsec`; look for `ECONNREFUSED 27017` in `backend.log`; run `install.sh` again if the DB never installed |
 | **Cannot log in as admin** / admin password lost | The admin password is random and printed only once | Reset it directly in MongoDB — **[INSTALL.md §4.6](./INSTALL.md)** |
 | A QR code asks for 2FA at login | Secure default of the backend | Scan it once, or `AUTH_REQUIRE_2FA_SETUP=0` in `/var/lib/vektorsec/data/.env` + restart (§4) |
@@ -396,7 +390,9 @@ When you write, include:
 
 ---
 
-**VektorSec 1.3.1 — trial edition (Linux x64 · Windows)** · PentestDB @ Developer By Raysiya
+**VektorSec 1.3.4 — trial edition (Linux x64 · Windows)** · PentestDB @ Developer By Raysiya
+
+Downloads: [Releases](../../releases/latest) · https://store.pentrail.dev/download
 
 *Authorized testing only*
 

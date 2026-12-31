@@ -1,6 +1,6 @@
 # 🛡️ VektorSec — คู่มือลูกค้า (เริ่มต้นอย่างเร็ว)
 
-**Windows + Linux (x64)** · เวอร์ชัน **1.3.1** · PentestDB @ Developer By Raysiya
+**Windows + Linux (x64)** · เวอร์ชัน **1.3.4** · PentestDB @ Developer By Raysiya
 
 > ⚠️ **ใช้ทดสอบเฉพาะระบบที่ได้รับอนุญาต** VektorSec มีไว้สำหรับงาน penetration test ที่คุณได้รับ
 > มอบหมาย (อยู่ใน scope ที่ตกลงกันไว้), ห้องแล็บ CTF / boot2root และระบบที่คุณเป็นเจ้าของ การใช้กับ
@@ -11,46 +11,48 @@
 
 | ไฟล์ที่ได้รับ | ไปที่ |
 |---|---|
-| `VektorSec-Setup-1.3.1-customer.exe` (ตัวติดตั้ง Windows) | §4 ด้านล่าง · คู่มือเต็ม **[INSTALL.md](./INSTALL.md)** |
-| `VektorSec-1.3.1-customer-linux-x64.tar.gz` (หรือพาร์ท `.tar.gz.001 …`) | **§4ข** ด้านล่าง · คู่มือเต็ม **[INSTALL-linux.md](./INSTALL-linux.md)** |
+| `VektorSec-Setup-1.3.4-trial.exe` (ตัวติดตั้ง Windows) | §4 ด้านล่าง · คู่มือเต็ม **[INSTALL.md](./INSTALL.md)** |
+| `VektorSec-1.3.4-trial-linux-x64.tar.gz` (Linux x64) | **§4ข** ด้านล่าง · คู่มือเต็ม **[INSTALL-linux.md](./INSTALL-linux.md)** |
+| ดาวน์โหลดไฟล์ติดตั้ง (ไฟล์เดียว ไม่ต้องต่อพาร์ท) | **[Releases](../../releases/latest)** · **https://store.pentrail.dev/download** |
 | เอกสารภาษาอังกฤษ | **[README.md](./README.md)** · **[INSTALL-linux.en.md](./INSTALL-linux.en.md)** |
 | อยากทดลองใช้ (trial) | **§0 — ขอทดลองใช้** ด้านล่าง |
 
 ---
 
-## 0. 🎫 ขอทดลองใช้ (trial) — สำหรับคนที่อยากลองก่อนซื้อ
+## 0. 🎫 ดาวน์โหลด + ขอทดลองใช้ (trial)
 
-1. **กรอกแบบฟอร์มคำขอ** →
-   **[แบบฟอร์มขอทดลองใช้ VektorSec (Google Form)](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1)**
-2. **ติดต่อทาง Facebook** →
-   **[facebook.com/new.Raysiya.wongyai](https://www.facebook.com/new.Raysiya.wongyai/)**
+**trial build — Windows `.exe` และ Linux x64 `.tar.gz` — ไฟล์เดียว ไม่ต้องต่อพาร์ท**
 
-ทีมงานจะตอบกลับพร้อม **trial build / trial key** สำหรับเครื่องของคุณ (ดู **Machine ID / HWID** ได้ที่หน้า activation และที่ `/license` → *คัดลอก HWID*)
+| สิ่งที่ต้องการ | ที่ไหน |
+|---|---|
+| 🪟 Windows (10 / 11 x64) | [`VektorSec-Setup-1.3.4-trial.exe`](../../releases/latest) |
+| 🐧 Linux x64 (Ubuntu / Debian / Kali) | [`VektorSec-1.3.4-trial-linux-x64.tar.gz`](../../releases/latest) |
+| 🌐 เวอร์ชันล่าสุด + SHA-256 | **https://store.pentrail.dev/download** |
+
+trial รันได้ 7 วันจากนาฬิกาเซิร์ฟเวอร์ · เมื่อพร้อมซื้อ ให้วางคีย์ `VEKL1.` ที่หน้า `/license` → **Activate**
+(คีย์ผูกกับ **HWID** ของเครื่อง — คัดลอกจากหน้า activation หรือ `/license` → *คัดลอก HWID*)
 
 | ช่องทาง | ใช้สำหรับ |
 |---|---|
-| 🎫 [แบบฟอร์มขอทดลองใช้](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | ขอทดลองใช้ก่อนซื้อ |
-| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | ติดต่อผู้ขาย: ติดตามผล, ซื้อ, ถาม |
-| ✈️ [Telegram @PentestDB](https://t.me/PentestDB) | ซัพพอร์ตเรื่อง HWID / การติดตั้ง (เร็วที่สุด) |
-| 🐙 [GitHub — PentestDB/vektorsec-electron](https://github.com/PentestDB/vektorsec-electron) | ดาวน์โหลด, release notes |
+| ⬇️ [Releases — ล่าสุด](../../releases/latest) | ไฟล์ติดตั้ง trial (Windows `.exe`, Linux `.tar.gz`) |
+| 🌐 [store.pentrail.dev/download](https://store.pentrail.dev/download) | เวอร์ชันล่าสุด + SHA-256 · รุ่นเต็ม (customer) หลังเข้าสู่ระบบ |
+| 🎫 [แบบฟอร์มขอทดลองใช้](https://docs.google.com/forms/d/e/1FAIpQLSccRn6Mp82CFbo9b0caYBh1epG20xZL5DpYJNp8k31zqZmtqA/viewform?pli=1) | ขอ trial key สำหรับเครื่องของคุณ |
+| 💬 [Facebook — Raysiya Wongyai](https://www.facebook.com/new.Raysiya.wongyai/) | ติดต่อผู้ขาย: ซื้อ, สอบถาม |
+| ✈️ [Telegram @PentestDB](https://t.me/PentestDB) | ซัพพอร์ตเรื่อง HWID / คีย์ / การติดตั้ง |
 
 ---
+---
 
-## 🆕 มีอะไรใหม่ใน v1.3.1
+## 🆕 มีอะไรใหม่ใน v1.3.4
 
 | ด้าน | การเปลี่ยนแปลง |
 |---|---|
-| 🧭 **Investigation dossier** | หน้าต่าง Investigation ไม่ขึ้น *"Report (0) / Targets: 0"* หลังรันอีกแล้ว — การค้นหา session ใช้ `sessionId` (ผูกกับ `uid`) แทนฟิลด์ `userId` ที่ไม่มีอยู่; dossier ยังรวม `targetmemories` และ shell session ที่ยังเปิดอยู่ด้วย |
-| 🔢 **ตัวเลขตรงกัน** | TARGETS / EXPLOITED / COMPROMISED / FINDINGS ในแท็บ Investigation กับ toolbar ของ Attack Path มาจากชุดข้อมูลเดียวกัน — ตัวเลขไม่เพี้ยนกันอีก |
-| 🧾 **จัดรูปแบบรายงาน** | แตกตาราง Markdown เป็นบรรทัดละแถว, เรียงตาราง timeline ใหม่ล่าสุดก่อน (UTC), ตัดบรรทัด `+…` ของ diff ที่หลุด; แชทแสดงตารางได้ถูกต้อง (remark-gfm) |
-| 🔍 **ตัวกรอง** | *Clear filters* รีเซ็ตตัวกรอง IP ด้วย, และตัวกรอง IP ค้นเจอ endpoint/host/title/CVE/CWE ของ finding |
-| ⚠️ **ข้อผิดพลาดชัดเจน** | คำขอ Investigation ที่ถูกปฏิเสธ (402 / 403 tier / 404 / 500) แสดงสาเหตุจริงใน alert พร้อมปุ่ม Retry แทนหน้าว่าง |
-| 🔑 **activate กลางเซสชัน** | ใส่คีย์แล้วล้าง cache ของ license verdict ทันที (ไม่ต้องรอ mount ใหม่) |
-| 🤖 **โมเดล** | Claude 5-series อัปเป็น **5.5**; แคตตาล็อกเพิ่ม Google (Gemini) และ Mistral; DeepSeek เปลี่ยนเป็น **V4** (`deepseek-flash`, `deepseek-v4-pro`) — id เก่า `deepseek-chat` / `deepseek-reasoner` / `v3` / `r1` ยังใช้ได้ (resolve เป็น Flash) |
-| ✨ **เมนู `+` ในช่องแชท** | ปุ่ม `+` ใหม่ในแถบ prompt: แนบไฟล์/รูป, slash command, เทมเพลตคำสั่งเป้าหมาย, แทรก context ของ session/scope, ล้าง draft |
-| 🪟 **ติดตั้ง Windows** | แอป **ติดตั้ง MongoDB + Redis ให้เองตอนเปิดครั้งแรก** (ดาวน์โหลดครั้งเดียว ~130 MB ขึ้น dialog "first-time setup") ไม่ต้องรอ 240 วิ / ไม่เจอ `The backend did not start on port 8081 after 240s` |
-| 🐧 **ติดตั้ง Linux** | `install.sh` รันซ้ำได้, ซ่อม unit ที่ถูก mask + ตรวจ `redis-cli ping`, อธิบาย `/api/ready = 502`, เตรียม `ADMIN_PASSWORD` และพิมพ์ข้อมูล `/admin`; `--no-deps` ยังตรวจ readiness |
-| ℹ️ **ข้อมูลเวอร์ชัน** | `GET /api/ready` และ `GET /api/local/version` รายงานเวอร์ชันที่รันอยู่ |
+| **หน้า Download** | **https://store.pentrail.dev/download** — trial ทั้ง Windows และ Linux พร้อมขนาด/วันที่/SHA-256 กดคัดลอกได้ · รุ่นเต็มสำหรับบัญชีที่มีไลเซนส์ |
+| **แพ็กเกจราคา** | `/pricing` และ `/topup` ดึงราคาจาก Licence Store โดยตรง (ขายตามระยะเวลา 30 วัน → ตลอดชีพ, USD + THB) ไม่ใช่โทเคน · แก้ข้อความได้ที่ **Admin → Content → Pricing & Top-up** |
+| **VektorSec Assistant** | ผู้ช่วยอธิบายขั้นตอนซื้อ/ชำระเงิน/ต่ออายุ และมีปุ่มลอยทุกหน้า (บนหน้าแชทกดเพื่อย้อนกลับหน้าเดิม) |
+| **ไทย / อังกฤษ** | คนไทยเข้าเว็บได้ไทยอัตโนมัติ (ตามประเทศ ผ่าน Cloudflare) นอกนั้นอังกฤษ · ข้อความอังกฤษที่ยังไม่มีคำแปลถูกแปลอัตโนมัติ |
+| **ความปลอดภัย** | CSP เข้มด้วย nonce ต่อ request (ไม่มี `unsafe-inline`), การผูก 2FA ต้องยืนยันอีเมล, OAuth `state` ผูกกับเบราว์เซอร์, reCAPTCHA v3 ตอนล็อกอิน, Cloudflare จำกัด rate + ปิดพอร์ตอื่นที่ไม่ใช่ 80/443 |
+| **หลังบ้าน (Admin)** | ปุ่มลบทุกแถวไลเซนส์ (รวมแถว `pending` ที่ยังไม่รับคีย์) และเมนูแบบปุ่มมนไม่ตัดบรรทัด |
 | 🔧 **ก่อนหน้า (1.2.8 / 1.3.0)** | ชุด Linux `tar.gz` + `install.sh` (Node 22 + MongoDB 7 + Redis + systemd), trial นับจากเซิร์ฟเวอร์, กู้รหัส admin, รายงาน + logs, audit log แบบ tamper-evident, Browser + Racer agents; **v1.3.0** เพิ่ม **Investigation Studio** |
 
 รายละเอียดเต็ม: [CHANGELOG](https://github.com/PentestDB/vektorsec-community/blob/main/CHANGELOG.md)
@@ -75,14 +77,14 @@
 
 ## ⚡ สรุปสั้น (TL;DR)
 
-> **ได้รับไฟล์ไหน?** `…-customer.exe` → **Windows** (บล็อกแรก) · `…-customer-linux-x64.tar.gz` (หรือพาร์ท `.001 …`) → **Linux** (บล็อกที่สอง)
-> **ทั้ง 2 บิลด์เป็นแบบเสียเงินเท่านั้น ไม่มีการทดลองใช้ฟรี** — หน้าแรกจะขอ license key ก่อนใช้งานทุกครั้ง
+> **ได้ไฟล์จากไหน?** ดาวน์โหลดไฟล์เดียวจาก **[Releases](../../releases/latest)** หรือ **https://store.pentrail.dev/download**
+> — `VektorSec-Setup-1.3.4-trial.exe` → **Windows** · `VektorSec-1.3.4-trial-linux-x64.tar.gz` → **Linux** (ไม่ต้องต่อพาร์ทอีกต่อไป)
 
 **Windows 10 / 11 (x64)** — powershell
 
 ```powershell
-# 1. ตรวจไฟล์ติดตั้งที่ได้รับ (เทียบกับ hash ที่ผู้ขายส่งให้)
-Get-FileHash ".\VektorSec-Setup-1.2.7-customer.exe" -Algorithm SHA256
+# 1. ตรวจไฟล์ติดตั้ง (SHA-256 ดูได้ในหน้า Releases / หน้า /download)
+Get-FileHash ".\VektorSec-Setup-1.3.4-trial.exe" -Algorithm SHA256
 
 # 2. รันตัวติดตั้ง (ไม่ต้องใช้สิทธิ์ Administrator — ติดตั้งแบบ per-user)
 #    ถ้า Windows SmartScreen เตือน: "More info" → "Run anyway"
@@ -91,7 +93,7 @@ Get-FileHash ".\VektorSec-Setup-1.2.7-customer.exe" -Algorithm SHA256
 $install = Join-Path $env:LOCALAPPDATA 'Programs\VektorSec'
 powershell -ExecutionPolicy Bypass -File "$install\resources\app\scripts\local-db.ps1" install
 
-# 4. เปิด VektorSec จาก shortcut บนเดสก์ท็อป → หน้า activation: คัดลอก Machine ID (HWID)
+# 4. เปิด VektorSec จาก shortcut → หน้า activation: คัดลอก Machine ID (HWID)
 #    ส่งให้ผู้ขาย → วางคีย์ VEKL1. ที่ได้รับกลับมา (§5)
 
 # 5. เพิ่มโมเดล AI: Settings → Models → เพิ่ม preset + API key → กำหนดเป็น Orchestrator
@@ -102,32 +104,30 @@ powershell -ExecutionPolicy Bypass -File "$install\resources\app\scripts\local-d
 **Linux — Ubuntu 20.04+ / Debian 11+ / Kali (x64)** — bash ต้องมี sudo
 
 ```bash
-# 0. ถ้าได้รับเป็นพาร์ท .001 .002 … ต้องต่อไฟล์ก่อน (รายละเอียด §4ข)
-cat VektorSec-1.2.7-customer-linux-x64.tar.gz.0* > VektorSec-1.2.7-customer-linux-x64.tar.gz
-sha256sum -c VektorSec-1.2.7-customer-linux-x64.tar.gz.sha256      # ต้องขึ้น OK
+# 1. ดาวน์โหลดไฟล์เดียว แล้วตรวจ hash (ต้องตรงกับค่านี้)
+sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
+#    5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974
 
-# 1. แตกไฟล์และติดตั้ง (Node 22 + MongoDB 7 + Redis + systemd, ~10 นาที)
-tar xzf VektorSec-1.2.7-customer-linux-x64.tar.gz
-cd vektorsec-1.2.7
+# 2. แตกไฟล์และติดตั้ง (Node 22 + MongoDB 7 + Redis + systemd, ~10 นาที)
+tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4
 sudo bash install.sh
 #    มี Node 22 / MongoDB / Redis อยู่แล้ว?  sudo bash install.sh --no-deps
 
-# 2. เปิด http://<ip-เซิร์ฟเวอร์>:3001 → หน้า activation: คัดลอก HWID ส่งให้ผู้ขาย → วางคีย์ VEKL1.
-# 3. รหัสผ่าน admin ที่สุ่มให้ (แสดงครั้งเดียว): sudo grep -i 'Temporary password' /var/lib/vektorsec/logs/backend.log
-# 4. เพิ่มโมเดล AI: Settings → Models → เพิ่ม preset + API key → กำหนดเป็น Orchestrator
+# 3. เปิด http://<ip-เซิร์ฟเวอร์>:3001 → หน้า activation: คัดลอก HWID ส่งให้ผู้ขาย → วางคีย์ VEKL1.
+# 4. รหัสผ่าน admin ที่สุ่มให้ (แสดงครั้งเดียว): sudo grep -i 'Temporary password' /var/lib/vektorsec/logs/backend.log
+# 5. เพิ่มโมเดล AI: Settings → Models → เพิ่ม preset + API key → กำหนดเป็น Orchestrator
 ```
 
 - ✅ **ไม่ต้องใช้ Docker** ทั้ง 2 แพลตฟอร์ม (Docker ใช้เฉพาะเมื่ออยากได้ Kali sandbox container)
 - ✅ **Windows:** ไม่ต้องใช้สิทธิ์ Administrator — แอปและข้อมูลอยู่ในโปรไฟล์ผู้ใช้ของคุณ
-- ✅ **Linux:** คำสั่งเดียว `install.sh` ติดตั้งให้ครบ (Node 22, MongoDB 7.0, Redis, systemd, เปิดเครื่องแล้วรันเอง)
-  และจะบอกว่าสำเร็จก็ต่อเมื่อ `GET /api/ready` ตอบ `200` แล้วเท่านั้น
-- 🔑 **เสียเงินเท่านั้น ไม่มีทดลองใช้ฟรี** หน้าแรก (หน้าต่างแอปบน Windows หรือ `http://<ip>:3001` บน Linux)
-  คือหน้า activation: คัดลอก **Machine ID (HWID)** ส่งให้ผู้ขาย แล้ววางคีย์ `VEKL1.` ที่ได้กลับมา
-  1 คีย์ = 1 เครื่อง (§5)
-- ⚠️ **Windows เท่านั้น: ต้องติดตั้ง MongoDB + Redis ครั้งเดียว** (ขั้นตอนที่ 3) ถ้าไม่มี หน้า login จะตอบ
-  `Gateway upstream error` — เป็นคำถามที่ฝ่ายซัพพอร์ตเจอบ่อยที่สุด (บน Linux ตัวติดตั้งจัดการให้)
-- 🧾 **สิ่งที่ส่งมอบให้ลูกค้า:** หน้า workspace → *Pentest report & logs* → **Browse…** →
-  **Save to folder** ได้รายงาน (Markdown / HTML / JSON) พร้อม log อีก 7 ไฟล์ในโฟลเดอร์เดียว (§6)
+- ✅ **Linux:** คำสั่งเดียว `install.sh` ติดตั้งให้ครบ (Node 22, MongoDB 7.0, Redis, systemd) และจะบอกว่าสำเร็จก็ต่อเมื่อ `GET /api/ready` ตอบ `200`
+- 🎫 **trial:** รันได้ 7 วันจากนาฬิกาเซิร์ฟเวอร์ · เมื่อพร้อมซื้อ วางคีย์ `VEKL1.` ที่ `/license` → **Activate** (1 คีย์ = 1 เครื่อง ผูกกับ HWID — §5)
+- ⚠️ **Windows เท่านั้น: ต้องติดตั้ง MongoDB + Redis ครั้งเดียว** (ขั้นตอนที่ 3) ถ้าไม่มี หน้า login จะตอบ `Gateway upstream error` (บน Linux ตัวติดตั้งจัดการให้)
+- 🧾 **สิ่งที่ส่งมอบให้ลูกค้า:** หน้า workspace → *Pentest report & logs* → **Browse…** → **Save to folder** (§6)
+
+---
+
 
 ---
 
@@ -155,18 +155,21 @@ sqlmap, Burp, Caido, …), **ความจำ** (workspace, attack chain, know
 
 | ไฟล์ | คืออะไร |
 |---|---|
-| `VektorSec-Setup-1.2.7-customer.exe` | **ตัวติดตั้ง Windows** (≈ 352 MB) ฝัง Electron/Node runtime มาด้วย จึงไม่ต้องติดตั้ง Node.js, pnpm หรือ Docker |
-| `VektorSec-1.2.7-customer-linux-x64.tar.gz` | **ชุดติดตั้ง Linux** (≈ 537 MB) สำหรับ Ubuntu / Debian / Kali x64 — มี `install.sh`, ตัวแอป และคู่มือครบ |
-| `*.exe.001 … .0NN` / `*.tar.gz.001 … .0NN` | ไฟล์เดียวกันที่แบ่งเป็นพาร์ทละ 20 MiB (สำหรับ GitHub / Telegram / Drive) — **ต้องต่อไฟล์ก่อน** ด้วย `JOIN.bat` (Windows) หรือ `JOIN-linux.sh` (§4ข) |
-| `*.sha256` | ค่า SHA-256 ของแต่ละไฟล์ — เทียบก่อนติดตั้งเสมอ |
-| `MANIFEST.txt` / `MANIFEST-linux.txt` | ขนาด, hash และรายการพาร์ททั้งหมด ใช้ตรวจว่าพาร์ทไหนโหลดมาไม่ครบ |
-| `README.md` / `README.th.md` | คู่มือเริ่มต้นฉบับนี้ (อังกฤษ / ไทย) — ครอบคลุมทั้ง Windows และ Linux |
+| `README.md` / `README.th.md` | คู่มือเริ่มต้น (อังกฤษ / ไทย) — ครอบคลุมทั้ง Windows และ Linux |
 | `INSTALL.md` | Windows: คู่มือติดตั้ง ตั้งค่า ตรวจสอบ และแก้ปัญหาแบบละเอียด |
 | `INSTALL-linux.md` / `INSTALL-linux.en.md` | Linux: คู่มือเต็ม (ไทย / อังกฤษ) — path, พอร์ต, `ufw`, MongoDB บน Kali, backup, อัปเดต, ถอนการติดตั้ง |
 | `pic/` (`01-landing.jpg` … `04-practice-targets.jpg`) | ภาพ 4 รูปที่ใช้ในคู่มือ — **ไม่จำเป็นต้องใช้ในการติดตั้ง** |
 
-ตัวติดตั้งรุ่นเก่า (`1.2.1`, `1.2.2`) อาจยังอยู่ในโฟลเดอร์เดียวกัน — **ติดตั้งรุ่นใหม่ที่สุดเสมอ**
-การอัปเกรดจะเก็บข้อมูลเดิมไว้
+**ไฟล์ติดตั้งไม่ได้อยู่ใน git** (ใหญ่ ~350 MB) — ดาวน์โหลดจาก **[Releases](../../releases/latest)** หรือ **https://store.pentrail.dev/download**:
+
+| บิลด์ | ไฟล์ | ขนาด | SHA-256 |
+|---|---|---|---|
+| Windows (trial) | `VektorSec-Setup-1.3.4-trial.exe` | 346.8 MB | `95532c87b9813208d1fde552c494c12886368f9b4404f653acca3b044937b1f7` |
+| Linux x64 (trial) | `VektorSec-1.3.4-trial-linux-x64.tar.gz` | 358.0 MB | `5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974` |
+
+> **repo นี้แจกเฉพาะรุ่น trial** — รุ่นเต็ม (customer) ส่งมอบผ่านร้าน: เข้าสู่ระบบที่ https://store.pentrail.dev → **ไลเซนส์ของฉัน** → *รับคีย์ของฉัน* → แล้วไปที่ https://store.pentrail.dev/download
+
+---
 
 ---
 
@@ -189,7 +192,7 @@ sqlmap, Burp, Caido, …), **ความจำ** (workspace, attack chain, know
 ### ขั้นที่ 1 — ตรวจไฟล์ก่อนรัน
 
 ```powershell
-Get-FileHash ".\VektorSec-Setup-1.2.7-customer.exe" -Algorithm SHA256 | Format-List
+Get-FileHash ".\VektorSec-Setup-1.3.4-trial.exe" -Algorithm SHA256 | Format-List
 ```
 
 เทียบค่ากับ SHA-256 ที่ผู้ขายประกาศไว้ ถ้าไม่ตรง **อย่ารันไฟล์** — ขอไฟล์ใหม่จากผู้ขาย
@@ -286,25 +289,23 @@ AUTH_REQUIRE_2FA_SETUP=0
 | เครือข่าย | เปิดพอร์ต **3001** ให้เบราว์เซอร์เข้าถึง | `install.sh` เปิดให้ใน `ufw` อัตโนมัติถ้า `ufw` ทำงานอยู่ |
 | อินเทอร์เน็ต | ครั้งเดียว ตอนติดตั้ง dependency | ใช้ `--no-deps` ถ้ามี Node 22 + MongoDB + Redis อยู่แล้ว |
 
-### ข.2 ต่อไฟล์พาร์ท (เฉพาะกรณีได้รับเป็น `.001 … .0NN`)
+### ข.2 ดาวน์โหลดและตรวจไฟล์ (ไฟล์เดียว ไม่ต้องต่อพาร์ท)
+
+ดาวน์โหลด `VektorSec-1.3.4-trial-linux-x64.tar.gz` จาก **[Releases](../../releases/latest)** หรือ **https://store.pentrail.dev/download** แล้วตรวจ:
 
 ```bash
-# วางทุกพาร์ทไว้โฟลเดอร์เดียวกัน แล้วเลือกวิธีใดวิธีหนึ่ง
-bash JOIN-linux.sh
-
-# หรือต่อเอง — ลำดับสำคัญ (.001 ต้องมาก่อน)
-cat VektorSec-1.2.7-customer-linux-x64.tar.gz.0* > VektorSec-1.2.7-customer-linux-x64.tar.gz
-sha256sum -c VektorSec-1.2.7-customer-linux-x64.tar.gz.sha256     # ต้องขึ้น OK
+sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
+# ต้องได้ 5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974
 ```
 
-`MANIFEST-linux.txt` บอกขนาดของทุกพาร์ท — ถ้าพาร์ทไหนขนาดไม่ครบ ให้โหลดพาร์ทนั้นใหม่
-**ห้ามติดตั้งถ้า hash ไม่ตรง**
+ถ้าค่าไม่ตรง แปลว่าไฟล์โหลดมาไม่ครบ — โหลดใหม่ **ห้ามติดตั้งถ้า hash ไม่ตรง**
 
+### ข.3 ติดตั้ง
 ### ข.3 ติดตั้ง
 
 ```bash
-tar xzf VektorSec-1.2.7-customer-linux-x64.tar.gz
-cd vektorsec-1.2.7
+tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4
 sudo bash install.sh
 
 # ตัวเลือก
@@ -551,7 +552,9 @@ powershell -ExecutionPolicy Bypass -File "$install\resources\app\scripts\local-d
 
 <div align="center">
 
-**VektorSec 1.3.1 — customer build (Windows + Linux)**
+**VektorSec 1.3.4 — trial build (Windows + Linux)**
+
+Downloads: [Releases](../../releases/latest) · https://store.pentrail.dev/download
 PentestDB @ Developer By Raysiya
 
 *ใช้ทดสอบเฉพาะระบบที่ได้รับอนุญาต*

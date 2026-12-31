@@ -1,13 +1,13 @@
 # 🛠️ VektorSec — Installation & Setup Guide
 
-**Linux x64 build (Ubuntu / Debian / Kali)** · version **1.2.8** · **trial edition** · PentestDB @ Developer By Raysiya
+**Linux x64 build (Ubuntu / Debian / Kali)** · version **1.3.4** · **trial edition** · PentestDB @ Developer By Raysiya
 
 > ⚠️ **Authorized testing only.** Use VektorSec only against systems you own or are
 > contractually permitted to test. You are responsible for your actions.
 >
 > Short version of this document: **[README.md](./README.md)**.
 
-This guide covers everything after you receive the bundle: joining the parts, installation,
+This guide covers everything after you download the bundle: installation,
 the local database, first login, **admin password reset**, model configuration, licensing,
 verification, troubleshooting, updating and uninstalling.
 
@@ -16,7 +16,7 @@ verification, troubleshooting, updating and uninstalling.
 ## 📑 Contents
 
 1. [Requirements](#1--requirements)
-2. [Join the parts, verify and install](#2--join-the-parts-verify-and-install)
+2. [Download, verify and install](#2--download-verify-and-install)
 3. [The local database (MongoDB + Redis)](#3--the-local-database-mongodb--redis)
 4. [First launch: accounts, 2FA and the AI model](#4--first-launch-accounts-2fa-and-the-ai-model)
    - 4.6 [**Admin password reset (MongoDB)**](#46--admin-password-reset-mongodb--bcryptjs) ← *locked out of admin? start here*
@@ -46,43 +46,34 @@ verification, troubleshooting, updating and uninstalling.
 
 ---
 
-## 2. 📥 Join the parts, verify and install
+## 2. 📥 Download, verify and install
 
-### 2.1 Join the 18 parts
+### 2.1 Download the bundle and verify it
 
-```bash
-cd /path/to/the/folder/with/the/parts
-bash JOIN-linux.sh
-```
-
-```
-Rebuilt: VektorSec-1.2.8-trial-linux-x64.tar.gz (373124755 bytes)
-Checking SHA-256 ...
-VektorSec-1.2.8-trial-linux-x64.tar.gz: OK
-```
-
-Manual equivalent (identical result — the parts must be concatenated in name order):
+Get `VektorSec-1.3.4-trial-linux-x64.tar.gz` from **[Releases](../../releases/latest)** or
+**https://store.pentrail.dev/download**, then check it:
 
 ```bash
-cat VektorSec-1.2.8-trial-linux-x64.tar.gz.0* > VektorSec-1.2.8-trial-linux-x64.tar.gz
-sha256sum -c VektorSec-1.2.8-trial-linux-x64.tar.gz.sha256
+sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
 ```
 
-Expected hash: `8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC`
+It must print:
 
-Windows: double-click **`JOIN.bat`** (`copy /b` + `certutil`), then copy the `tar.gz` to the
-Linux host.
+```
+5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974  VektorSec-1.3.4-trial-linux-x64.tar.gz
+```
 
-> `FAILED` / `SHA-256 mismatch` means at least one part is truncated or belongs to a different
-> build. Compare each file with `MANIFEST.txt` and re-download the short one. **Never install
-> while the hash does not match** — a truncated archive fails halfway through unpacking and
-> leaves a half-installed app.
+A different value means the download is truncated. **Never install while the hash does not
+match** — a truncated archive fails halfway through unpacking and leaves a half-installed app.
+On Windows the matching installer is `VektorSec-Setup-1.3.4-trial.exe` (its SHA-256 is shown on the
+download page).
 
+### 2.2 Unpack and install
 ### 2.2 Unpack and install
 
 ```bash
-tar xzf VektorSec-1.2.8-trial-linux-x64.tar.gz
-cd vektorsec-1.2.8
+tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4
 sudo bash install.sh
 ```
 
@@ -447,8 +438,8 @@ tail -50 /var/lib/vektorsec/logs/backend.log
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| `SHA-256 mismatch` after `JOIN-linux.sh` | A part is truncated or from another build | Compare with `MANIFEST.txt`, re-download that part, re-join (§2.1) |
-| `tar: Unexpected EOF` | Incomplete archive | Same as above |
+| `sha256sum` does not match the value above | The download is truncated, or another build got mixed in | Download the file again and verify (§2.1) |
+| `tar: Unexpected EOF` | Incomplete archive | Same as above — download the bundle again |
 | Login: **Gateway upstream error** | Backend down — MongoDB/Redis missing or unreachable | §3; look for `Secret MONGO_URI not found` / `ECONNREFUSED 27017` in `backend.log` |
 | Login: wrong password for admin | The admin password was generated, not chosen | **§4.6** — reset it in MongoDB |
 | Admin account missing entirely | The seed ran with a different e-mail, or the DB was replaced | `mongosh … 'db.users.find({},{email:1,role:1}).toArray()'`, then §4.6 |
@@ -483,7 +474,7 @@ lines, not your engagement data — but skim it before sending.
 ### 10.1 Update to a newer version
 
 ```bash
-# join + verify the new bundle first (§2.1), then:
+# download + verify the new bundle first (§2.1), then:
 tar xzf VektorSec-<new-version>-trial-linux-x64.tar.gz
 cd vektorsec-<new-version>
 sudo bash install.sh          # overwrites /opt/vektorsec/app
@@ -540,7 +531,7 @@ Include the version, the **HWID**, the SHA-256 of the bundle and the support bun
 
 ---
 
-**VektorSec 1.2.8 (trial, Linux x64)** · SHA-256 of the bundle:
-`8C594373D83A43AE9679611AEFF233006563498E8A1CECCEB033788F1640E0BC`
+**VektorSec 1.3.4 (trial, Linux x64)** · SHA-256 of the bundle:
+`5924928CAF8973E7034A79D8B9172CEACD7A53F9BF8C2CD7C404695BD2FA5974`
 
 ---

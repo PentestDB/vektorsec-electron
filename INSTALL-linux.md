@@ -7,7 +7,7 @@
 > English version: [`INSTALL.en.md`](INSTALL.en.md)
 
 ```
-vektorsec-1.2.7/
+vektorsec-1.3.4/
 ├── install.sh                     ตัวติดตั้ง (ระบบ, service, data dir)
 ├── README.txt                     สรุปสั้นสำหรับเปิดอ่านบน server
 ├── INSTALL.md                     เอกสารนี้ (ไทย)
@@ -40,15 +40,15 @@ vektorsec-1.2.7/
 
 ```bash
 # 1) คัดลอกชุดติดตั้งขึ้นเครื่อง (ทำจากเครื่องของคุณ)
-scp VektorSec-1.2.7-customer-linux-x64.tar.gz user@SERVER:/tmp/
+scp VektorSec-1.3.4-trial-linux-x64.tar.gz user@SERVER:/tmp/
 
 # 2) (ถ้ามีไฟล์ .sha256 แนบมา) ตรวจความถูกต้องก่อน
 cd /tmp
-sha256sum -c VektorSec-1.2.7-customer-linux-x64.tar.gz.sha256
+sha256sum -c VektorSec-1.3.4-trial-linux-x64.tar.gz.sha256
 
 # 3) แตกไฟล์และติดตั้ง
-tar xzf VektorSec-1.2.7-customer-linux-x64.tar.gz
-cd vektorsec-1.2.7
+tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4
 sudo bash install.sh
 ```
 
