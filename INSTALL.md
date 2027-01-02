@@ -1,6 +1,6 @@
 # 🛠️ VektorSec — Installation & Setup Guide
 
-**Linux x64 build (Ubuntu / Debian / Kali)** · version **1.3.4** · **trial edition** · PentestDB @ Developer By Raysiya
+**Linux x64 build (Ubuntu / Debian / Kali)** · version **1.3.4-1** · **trial edition** · PentestDB @ Developer By Raysiya
 
 > ⚠️ **Authorized testing only.** Use VektorSec only against systems you own or are
 > contractually permitted to test. You are responsible for your actions.
@@ -50,30 +50,30 @@ verification, troubleshooting, updating and uninstalling.
 
 ### 2.1 Download the bundle and verify it
 
-Get `VektorSec-1.3.4-trial-linux-x64.tar.gz` from **[Releases](../../releases/latest)** or
+Get `VektorSec-1.3.4-1-trial-linux-x64.tar.gz` from **[Releases](../../releases/latest)** or
 **https://store.pentrail.dev/download**, then check it:
 
 ```bash
-sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
+sha256sum VektorSec-1.3.4-1-trial-linux-x64.tar.gz
 ```
 
 It must print:
 
 ```
-5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974  VektorSec-1.3.4-trial-linux-x64.tar.gz
+34c45520373eb12e3f31e02e4436ab5efb30aa21a3009a7711393f66f7366f1b  VektorSec-1.3.4-1-trial-linux-x64.tar.gz
 ```
 
 A different value means the download is truncated. **Never install while the hash does not
 match** — a truncated archive fails halfway through unpacking and leaves a half-installed app.
-On Windows the matching installer is `VektorSec-Setup-1.3.4-trial.exe` (its SHA-256 is shown on the
+On Windows the matching installer is `VektorSec-Setup-1.3.4-1-trial.exe` (its SHA-256 is shown on the
 download page).
 
 ### 2.2 Unpack and install
 ### 2.2 Unpack and install
 
 ```bash
-tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
-cd vektorsec-1.3.4
+tar xzf VektorSec-1.3.4-1-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4-1
 sudo bash install.sh
 ```
 
@@ -531,7 +531,7 @@ Include the version, the **HWID**, the SHA-256 of the bundle and the support bun
 
 ---
 
-**VektorSec 1.3.4 (trial, Linux x64)** · SHA-256 of the bundle:
+**VektorSec 1.3.4-1 (trial, Linux x64)** · SHA-256 of the bundle:
 `5924928CAF8973E7034A79D8B9172CEACD7A53F9BF8C2CD7C404695BD2FA5974`
 
 ---

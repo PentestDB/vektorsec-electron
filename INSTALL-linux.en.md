@@ -8,7 +8,7 @@
 > ฉบับภาษาไทย: [`INSTALL.md`](INSTALL.md)
 
 ```
-vektorsec-1.3.4/
+vektorsec-1.3.4-1/
 ├── install.sh                     the installer (OS deps, service, data dirs)
 ├── README.txt                     one-page summary to read on the server
 ├── INSTALL.md                     Thai guide
@@ -41,15 +41,15 @@ vektorsec-1.3.4/
 
 ```bash
 # 1) copy the bundle to the server (run this on your own machine)
-scp VektorSec-1.3.4-trial-linux-x64.tar.gz user@SERVER:/tmp/
+scp VektorSec-1.3.4-1-trial-linux-x64.tar.gz user@SERVER:/tmp/
 
 # 2) verify the download (the .sha256 file ships next to the tarball)
 cd /tmp
-sha256sum -c VektorSec-1.3.4-trial-linux-x64.tar.gz.sha256
+sha256sum -c VektorSec-1.3.4-1-trial-linux-x64.tar.gz.sha256
 
 # 3) unpack and install
-tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
-cd vektorsec-1.3.4
+tar xzf VektorSec-1.3.4-1-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4-1
 sudo bash install.sh
 ```
 

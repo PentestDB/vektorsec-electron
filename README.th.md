@@ -1,6 +1,6 @@
 # 🛡️ VektorSec — คู่มือลูกค้า (เริ่มต้นอย่างเร็ว)
 
-**Windows + Linux (x64)** · เวอร์ชัน **1.3.4** · PentestDB @ Developer By Raysiya
+**Windows + Linux (x64)** · เวอร์ชัน **1.3.4-1** · PentestDB @ Developer By Raysiya
 
 > ⚠️ **ใช้ทดสอบเฉพาะระบบที่ได้รับอนุญาต** VektorSec มีไว้สำหรับงาน penetration test ที่คุณได้รับ
 > มอบหมาย (อยู่ใน scope ที่ตกลงกันไว้), ห้องแล็บ CTF / boot2root และระบบที่คุณเป็นเจ้าของ การใช้กับ
@@ -11,8 +11,8 @@
 
 | ไฟล์ที่ได้รับ | ไปที่ |
 |---|---|
-| `VektorSec-Setup-1.3.4-trial.exe` (ตัวติดตั้ง Windows) | §4 ด้านล่าง · คู่มือเต็ม **[INSTALL.md](./INSTALL.md)** |
-| `VektorSec-1.3.4-trial-linux-x64.tar.gz` (Linux x64) | **§4ข** ด้านล่าง · คู่มือเต็ม **[INSTALL-linux.md](./INSTALL-linux.md)** |
+| `VektorSec-Setup-1.3.4-1-trial.exe` (ตัวติดตั้ง Windows) | §4 ด้านล่าง · คู่มือเต็ม **[INSTALL.md](./INSTALL.md)** |
+| `VektorSec-1.3.4-1-trial-linux-x64.tar.gz` (Linux x64) | **§4ข** ด้านล่าง · คู่มือเต็ม **[INSTALL-linux.md](./INSTALL-linux.md)** |
 | ดาวน์โหลดไฟล์ติดตั้ง (ไฟล์เดียว ไม่ต้องต่อพาร์ท) | **[Releases](../../releases/latest)** · **https://store.pentrail.dev/download** |
 | เอกสารภาษาอังกฤษ | **[README.md](./README.md)** · **[INSTALL-linux.en.md](./INSTALL-linux.en.md)** |
 | อยากทดลองใช้ (trial) | **§0 — ขอทดลองใช้** ด้านล่าง |
@@ -25,8 +25,8 @@
 
 | สิ่งที่ต้องการ | ที่ไหน |
 |---|---|
-| 🪟 Windows (10 / 11 x64) | [`VektorSec-Setup-1.3.4-trial.exe`](../../releases/latest) |
-| 🐧 Linux x64 (Ubuntu / Debian / Kali) | [`VektorSec-1.3.4-trial-linux-x64.tar.gz`](../../releases/latest) |
+| 🪟 Windows (10 / 11 x64) | [`VektorSec-Setup-1.3.4-1-trial.exe`](../../releases/latest) |
+| 🐧 Linux x64 (Ubuntu / Debian / Kali) | [`VektorSec-1.3.4-1-trial-linux-x64.tar.gz`](../../releases/latest) |
 | 🌐 เวอร์ชันล่าสุด + SHA-256 | **https://store.pentrail.dev/download** |
 
 trial รันได้ 7 วันจากนาฬิกาเซิร์ฟเวอร์ · เมื่อพร้อมซื้อ ให้วางคีย์ `VEKL1.` ที่หน้า `/license` → **Activate**
@@ -43,17 +43,20 @@ trial รันได้ 7 วันจากนาฬิกาเซิร์�
 ---
 ---
 
-## 🆕 มีอะไรใหม่ใน v1.3.4
+## 🆕 มีอะไรใหม่ใน v1.3.4-1
 
 | ด้าน | การเปลี่ยนแปลง |
 |---|---|
-| **หน้า Download** | **https://store.pentrail.dev/download** — trial ทั้ง Windows และ Linux พร้อมขนาด/วันที่/SHA-256 กดคัดลอกได้ · รุ่นเต็มสำหรับบัญชีที่มีไลเซนส์ |
-| **แพ็กเกจราคา** | `/pricing` และ `/topup` ดึงราคาจาก Licence Store โดยตรง (ขายตามระยะเวลา 30 วัน → ตลอดชีพ, USD + THB) ไม่ใช่โทเคน · แก้ข้อความได้ที่ **Admin → Content → Pricing & Top-up** |
-| **VektorSec Assistant** | ผู้ช่วยอธิบายขั้นตอนซื้อ/ชำระเงิน/ต่ออายุ และมีปุ่มลอยทุกหน้า (บนหน้าแชทกดเพื่อย้อนกลับหน้าเดิม) |
-| **ไทย / อังกฤษ** | คนไทยเข้าเว็บได้ไทยอัตโนมัติ (ตามประเทศ ผ่าน Cloudflare) นอกนั้นอังกฤษ · ข้อความอังกฤษที่ยังไม่มีคำแปลถูกแปลอัตโนมัติ |
-| **ความปลอดภัย** | CSP เข้มด้วย nonce ต่อ request (ไม่มี `unsafe-inline`), การผูก 2FA ต้องยืนยันอีเมล, OAuth `state` ผูกกับเบราว์เซอร์, reCAPTCHA v3 ตอนล็อกอิน, Cloudflare จำกัด rate + ปิดพอร์ตอื่นที่ไม่ใช่ 80/443 |
-| **หลังบ้าน (Admin)** | ปุ่มลบทุกแถวไลเซนส์ (รวมแถว `pending` ที่ยังไม่รับคีย์) และเมนูแบบปุ่มมนไม่ตัดบรรทัด |
-| 🔧 **ก่อนหน้า (1.2.8 / 1.3.0)** | ชุด Linux `tar.gz` + `install.sh` (Node 22 + MongoDB 7 + Redis + systemd), trial นับจากเซิร์ฟเวอร์, กู้รหัส admin, รายงาน + logs, audit log แบบ tamper-evident, Browser + Racer agents; **v1.3.0** เพิ่ม **Investigation Studio** |
+| **หลักฐานที่ตรวจสอบได้** | finding มี **exploit witness** (request/คำสั่ง, response, SHA-256 และ verifier แยกตามคลาส SQLi / XSS / SSRF / IDOR / RCE) พร้อมระดับการยืนยัน *confirmed* / *probable* / *unverified* · รายงานมีหัวข้อ **"PoC & Fix verification"** และหน้า vulnerability แสดงหลักฐาน |
+| **ตรวจว่าลูกค้าแก้แล้วจริงหรือยัง** | กดครั้งเดียวที่ finding: ส่งหลักฐานชุดใหม่แล้วได้ผล `fixed` / `still_vulnerable` / `cannot_verify` (ไม่สรุปว่า fixed จากความไม่มีหลักฐาน) พร้อมประวัติการ re-test ต่อ finding |
+| **agent คมขึ้น** | supervisor จับงานที่ตัน, attack-frontier จากกราฟการโจมตี, hypothesis ledger (ข้อที่พิสูจน์แล้วว่าล้มจะไม่ถูกทดซ้ำ), authz differential (IDOR/BOLA A เทียบ B), evasion bandit, quarantine prompt injection จากผลลัพธ์ของเป้า, operator feedback และ model routing ที่เรียนรู้จากงานที่จบ |
+| **CI / guardrails / ส่งงานต่อ** | `vektorsec ci` ออก **SARIF 2.1.0** · guardrails บล็อกคำสั่งทำลาย + ตั้ง testing window / rate limit ต่อเป้า · export เป็น **GitHub issues / Jira / Markdown** พร้อม mapping OWASP, PCI DSS, NIS2, ISO 27001 · benchmark อยู่ที่ `docs/BENCHMARK.md` |
+| **Bring your own MCP** | เพิ่ม external MCP server ได้ (ส่วนตัวหรือแชร์ใน workspace) → tool ของเขามาให้ agent ใช้ผ่าน `mcp_external_list` / `mcp_external_call` (ผลลัพธ์ถือเป็น untrusted) |
+| **Hive** | maintainer มี console ที่ `/admin/hive` (nodes, runs, artifacts, agent tokens) · เครื่องลูกค้าเปิด **Hive Worker** เองได้ (ปิดเป็นค่าเริ่มต้น พร้อมข้อความยินยอมและบอกว่าส่งข้อมูลอะไร) |
+| **Security Watch** | ตรวจ dependency รายวัน + ข่าว CVE ที่ตรงกับ stack ที่ `/admin/security-watch` (มี webhook) · auto-patch แบบมีเกต (`npm run deps:audit` / `deps:patch`) หยุดก่อนปล่อย |
+| **ร้านและการชำระเงิน** | Stripe refund/dispute → revoke ไลเซนส์ + **lock HWID** (ปลดอัตโนมัติเมื่อซื้อใหม่) · crypto ยืนยันด้วย TxID · การ์ด "What's new" หน้าแรกแก้ได้จาก Admin · badge เวอร์ชันมาจาก build |
+| **Honeypot** | event ของผู้สแกนแสดง **ISP / ASN** ของ IP |
+| 🔧 **ก่อนหน้า (1.3.4)** | หน้า download, แพ็กเกจราคา, VektorSec Assistant, ไทย/อังกฤษอัตโนมัติ, CSP เข้ม + 2FA + OAuth state + reCAPTCHA, หลังบ้านปุ่มลบ/เมนู pill; **1.3.0** เพิ่ม Investigation Studio |
 
 รายละเอียดเต็ม: [CHANGELOG](https://github.com/PentestDB/vektorsec-community/blob/main/CHANGELOG.md)
 
@@ -78,13 +81,13 @@ trial รันได้ 7 วันจากนาฬิกาเซิร์�
 ## ⚡ สรุปสั้น (TL;DR)
 
 > **ได้ไฟล์จากไหน?** ดาวน์โหลดไฟล์เดียวจาก **[Releases](../../releases/latest)** หรือ **https://store.pentrail.dev/download**
-> — `VektorSec-Setup-1.3.4-trial.exe` → **Windows** · `VektorSec-1.3.4-trial-linux-x64.tar.gz` → **Linux** (ไม่ต้องต่อพาร์ทอีกต่อไป)
+> — `VektorSec-Setup-1.3.4-1-trial.exe` → **Windows** · `VektorSec-1.3.4-1-trial-linux-x64.tar.gz` → **Linux** (ไม่ต้องต่อพาร์ทอีกต่อไป)
 
 **Windows 10 / 11 (x64)** — powershell
 
 ```powershell
 # 1. ตรวจไฟล์ติดตั้ง (SHA-256 ดูได้ในหน้า Releases / หน้า /download)
-Get-FileHash ".\VektorSec-Setup-1.3.4-trial.exe" -Algorithm SHA256
+Get-FileHash ".\VektorSec-Setup-1.3.4-1-trial.exe" -Algorithm SHA256
 
 # 2. รันตัวติดตั้ง (ไม่ต้องใช้สิทธิ์ Administrator — ติดตั้งแบบ per-user)
 #    ถ้า Windows SmartScreen เตือน: "More info" → "Run anyway"
@@ -105,12 +108,12 @@ powershell -ExecutionPolicy Bypass -File "$install\resources\app\scripts\local-d
 
 ```bash
 # 1. ดาวน์โหลดไฟล์เดียว แล้วตรวจ hash (ต้องตรงกับค่านี้)
-sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
-#    5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974
+sha256sum VektorSec-1.3.4-1-trial-linux-x64.tar.gz
+#    34c45520373eb12e3f31e02e4436ab5efb30aa21a3009a7711393f66f7366f1b
 
 # 2. แตกไฟล์และติดตั้ง (Node 22 + MongoDB 7 + Redis + systemd, ~10 นาที)
-tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
-cd vektorsec-1.3.4
+tar xzf VektorSec-1.3.4-1-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4-1
 sudo bash install.sh
 #    มี Node 22 / MongoDB / Redis อยู่แล้ว?  sudo bash install.sh --no-deps
 
@@ -164,8 +167,8 @@ sqlmap, Burp, Caido, …), **ความจำ** (workspace, attack chain, know
 
 | บิลด์ | ไฟล์ | ขนาด | SHA-256 |
 |---|---|---|---|
-| Windows (trial) | `VektorSec-Setup-1.3.4-trial.exe` | 346.8 MB | `95532c87b9813208d1fde552c494c12886368f9b4404f653acca3b044937b1f7` |
-| Linux x64 (trial) | `VektorSec-1.3.4-trial-linux-x64.tar.gz` | 358.0 MB | `5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974` |
+| Windows (trial) | `VektorSec-Setup-1.3.4-1-trial.exe` | 347.3 MB | `27412a95ebfeb7053324fa4fce4fef757b3a9e893dcd3622c97bb6e6956cfe53` |
+| Linux x64 (trial) | `VektorSec-1.3.4-1-trial-linux-x64.tar.gz` | 358.5 MB | `34c45520373eb12e3f31e02e4436ab5efb30aa21a3009a7711393f66f7366f1b` |
 
 > **repo นี้แจกเฉพาะรุ่น trial** — รุ่นเต็ม (customer) ส่งมอบผ่านร้าน: เข้าสู่ระบบที่ https://store.pentrail.dev → **ไลเซนส์ของฉัน** → *รับคีย์ของฉัน* → แล้วไปที่ https://store.pentrail.dev/download
 
@@ -192,7 +195,7 @@ sqlmap, Burp, Caido, …), **ความจำ** (workspace, attack chain, know
 ### ขั้นที่ 1 — ตรวจไฟล์ก่อนรัน
 
 ```powershell
-Get-FileHash ".\VektorSec-Setup-1.3.4-trial.exe" -Algorithm SHA256 | Format-List
+Get-FileHash ".\VektorSec-Setup-1.3.4-1-trial.exe" -Algorithm SHA256 | Format-List
 ```
 
 เทียบค่ากับ SHA-256 ที่ผู้ขายประกาศไว้ ถ้าไม่ตรง **อย่ารันไฟล์** — ขอไฟล์ใหม่จากผู้ขาย
@@ -291,11 +294,11 @@ AUTH_REQUIRE_2FA_SETUP=0
 
 ### ข.2 ดาวน์โหลดและตรวจไฟล์ (ไฟล์เดียว ไม่ต้องต่อพาร์ท)
 
-ดาวน์โหลด `VektorSec-1.3.4-trial-linux-x64.tar.gz` จาก **[Releases](../../releases/latest)** หรือ **https://store.pentrail.dev/download** แล้วตรวจ:
+ดาวน์โหลด `VektorSec-1.3.4-1-trial-linux-x64.tar.gz` จาก **[Releases](../../releases/latest)** หรือ **https://store.pentrail.dev/download** แล้วตรวจ:
 
 ```bash
-sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
-# ต้องได้ 5924928caf8973e7034a79d8b9172ceacd7a53f9bf8c2cd7c404695bd2fa5974
+sha256sum VektorSec-1.3.4-1-trial-linux-x64.tar.gz
+# ต้องได้ 34c45520373eb12e3f31e02e4436ab5efb30aa21a3009a7711393f66f7366f1b
 ```
 
 ถ้าค่าไม่ตรง แปลว่าไฟล์โหลดมาไม่ครบ — โหลดใหม่ **ห้ามติดตั้งถ้า hash ไม่ตรง**
@@ -304,8 +307,8 @@ sha256sum VektorSec-1.3.4-trial-linux-x64.tar.gz
 ### ข.3 ติดตั้ง
 
 ```bash
-tar xzf VektorSec-1.3.4-trial-linux-x64.tar.gz
-cd vektorsec-1.3.4
+tar xzf VektorSec-1.3.4-1-trial-linux-x64.tar.gz
+cd vektorsec-1.3.4-1
 sudo bash install.sh
 
 # ตัวเลือก
@@ -552,7 +555,7 @@ powershell -ExecutionPolicy Bypass -File "$install\resources\app\scripts\local-d
 
 <div align="center">
 
-**VektorSec 1.3.4 — trial build (Windows + Linux)**
+**VektorSec 1.3.4-1 — trial build (Windows + Linux)**
 
 Downloads: [Releases](../../releases/latest) · https://store.pentrail.dev/download
 PentestDB @ Developer By Raysiya
